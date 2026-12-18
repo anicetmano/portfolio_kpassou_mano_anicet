@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KPASSOU Mano Anicet — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <!-- Header / Navigation -->
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="#accueil" class="logo">
+        <span class="logo-badge">KMA</span>
+        <span class="logo-text">KPASSOU Mano Anicet</span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Ouvrir le menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav-links" id="navLinks">
+        <a href="#apropos">À propos</a>
+        <a href="#formation">Formation</a>
+        <a href="#travaux">Travaux pratiques</a>
+        <a href="#repetiteur">Répétiteur</a>
+        <a href="#contact">Contact</a>
+        <a href="cv.html" class="btn btn-sm btn-primary" target="_blank">Mon CV</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="accueil" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <div class="status-pill">
+            <span class="dot"></span> Disponible pour opportunités &amp; stages
+          </div>
+          <h1>KPASSOU <span class="accent">Mano Anicet</span></h1>
+          <p class="subtitle">
+            Étudiant en <strong>Licence 3 Mathématiques-Informatique</strong>. Je me prépare à devenir <strong>administrateur de bases de données</strong>.
+          </p>
+
+          <div class="hero-actions">
+            <a href="mailto:anicetmano496@gmail.com" class="btn btn-primary">
+              Écrire un e-mail
+            </a>
+            <a href="https://github.com/anicetmano" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+              Voir mon GitHub
+            </a>
+            <a href="cv.html" target="_blank" class="btn btn-secondary">
+              Consulter / Télécharger mon CV
+            </a>
+          </div>
+
+          <!-- SQL Terminal Card (High Contrast Light) -->
+          <div class="sql-card">
+            <div class="sql-header">
+              <div class="sql-dots">
+                <span class="red"></span>
+                <span class="yellow"></span>
+                <span class="green"></span>
+              </div>
+              <span class="sql-title">mysql &gt; requete_profil.sql</span>
+            </div>
+            <div class="sql-code">
+              <code>
+                <span class="kw">SELECT</span> prenom, nom, niveau, objectif<br />
+                <span class="kw">FROM</span> etudiant<br />
+                <span class="kw">WHERE</span> nom = <span class="str">'KPASSOU'</span>;
+              </code>
+            </div>
+            <div class="sql-result">
+              <table>
+                <thead>
+                  <tr>
+                    <th>prenom</th>
+                    <th>nom</th>
+                    <th>niveau</th>
+                    <th>objectif</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Mano Anicet</td>
+                    <td>KPASSOU</td>
+                    <td>Licence 3</td>
+                    <td>Administrateur de bases de données</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <!-- Profile Photo Card -->
+        <div class="hero-photo-wrapper">
+          <div class="photo-card">
+            <div class="photo-frame" id="photoFrame">
+              <img id="profileImage" src="assets/img/avatar-placeholder.svg" alt="Photo de KPASSOU Mano Anicet" />
+            </div>
+            <label for="photoUpload" class="btn-change-photo">
+              Changer la photo
+            </label>
+            <input type="file" id="photoUpload" accept="image/*" hidden />
+            <p class="photo-hint">Astuce : pour rendre la photo permanente, remplace <code>assets/img/photo.jpg</code> dans le dossier.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- À propos -->
+    <section id="apropos" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">// 01. Profil</span>
+          <h2>À propos</h2>
+        </div>
+        <div class="about-grid">
+          <div class="about-card">
+            <p class="lead">
+              J’ai <strong>25 ans</strong>. Je suis né le <strong>8 octobre 2001</strong> à Port-Bouët, à Abidjan.
+            </p>
+            <p>
+              Je programme en <strong>C</strong>, j’écris des requêtes <strong>SQL</strong>, et j’apprends le <strong>web</strong>. J’aime comprendre comment les données sont stockées, reliées et interrogées.
+            </p>
+          </div>
+          <div class="info-cards">
+            <div class="info-item">
+              <span class="info-label">Localisation</span>
+              <span class="info-value">Abidjan, Côte d’Ivoire</span>
+            </div>
+            <div class="info-item">
+              <span class="info-label">Objectif</span>
+              <span class="info-value">Administrateur de bases de données (DBA)</span>
+            </div>
+            <div class="info-item">
+              <span class="info-label">Technologies</span>
+              <span class="info-value">Langage C • SQL (MySQL/MariaDB) • HTML / CSS / JS</span>
+            </div>
+            <div class="info-item">
+              <span class="info-label">Langue</span>
+              <span class="info-value">Français</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Formation -->
+    <section id="formation" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">// 02. Parcours académique</span>
+          <h2>Formation</h2>
+        </div>
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="timeline-dot active"></div>
+            <div class="timeline-content">
+              <span class="timeline-status ongoing">En cours</span>
+              <h3>Licence 3 Mathématiques-Informatique, option informatique</h3>
+              <p class="timeline-place">Université Nangui Abrogoua, SFA</p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <span class="timeline-status done">Obtenu</span>
+              <h3>Baccalauréat série D</h3>
+              <p class="timeline-place">Lycée Municipal d’Abobo</p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <span class="timeline-status done">Obtenu</span>
+              <h3>BEPC</h3>
+              <p class="timeline-place">Collège, Lycée La Paix de Gagnoa</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Travaux pratiques -->
+    <section id="travaux" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">// 03. Pratique &amp; Technique</span>
+          <h2>Travaux pratiques</h2>
+        </div>
+
+        <div class="table-wrapper">
+          <table class="tp-table">
+            <thead>
+              <tr>
+                <th>Domaine</th>
+                <th>Ce que j’ai fait</th>
+                <th>Outils</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><span class="badge badge-c">Langage C</span></td>
+                <td>Manipulation de tableaux et de pointeurs. Tris de tableaux : tri fusion, tri par sélection, tri rapide.</td>
+                <td><code>Code::Blocks</code></td>
+              </tr>
+              <tr>
+                <td><span class="badge badge-sql">Bases de données</span></td>
+                <td>Requêtes SQL sur une base importée : <code>SELECT</code>, jointures, <code>WHERE</code>, <code>GROUP BY</code>.</td>
+                <td><code>XAMPP (MySQL/MariaDB)</code></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p class="note-github">
+          D’autres projets seront ajoutés sur mon <a href="https://github.com/anicetmano" target="_blank" rel="noopener noreferrer">GitHub</a> au fil de mon apprentissage.
+        </p>
+      </div>
+    </section>
+
+    <!-- Répétiteur -->
+    <section id="repetiteur" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">// 04. Expérience</span>
+          <h2>Répétiteur</h2>
+        </div>
+        <div class="tutor-card">
+          <p class="lead">En parallèle de mes études, je donne des cours à domicile.</p>
+          <div class="tutor-grid">
+            <div class="tutor-box">
+              <h3>Matières enseignées</h3>
+              <ul>
+                <li>Mathématiques</li>
+                <li>Physique</li>
+              </ul>
+            </div>
+            <div class="tutor-box">
+              <h3>J’accompagne trois élèves</h3>
+              <ul>
+                <li>Première D</li>
+                <li>Seconde C</li>
+                <li>4ème</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">// 05. Me joindre</span>
+          <h2>Contact</h2>
+        </div>
+        <div class="contact-grid">
+          <a href="mailto:anicetmano496@gmail.com" class="contact-card">
+            <span class="contact-label">E-mail</span>
+            <span class="contact-value">anicetmano496@gmail.com</span>
+          </a>
+          <a href="https://github.com/anicetmano" target="_blank" rel="noopener noreferrer" class="contact-card">
+            <span class="contact-label">GitHub</span>
+            <span class="contact-value">github.com/anicetmano</span>
+          </a>
+          <a href="tel:+2250142076743" class="contact-card">
+            <span class="contact-label">Téléphone 1</span>
+            <span class="contact-value">01 42 07 67 43</span>
+          </a>
+          <a href="tel:+2250757398140" class="contact-card">
+            <span class="contact-label">Téléphone 2</span>
+            <span class="contact-value">07 57 39 81 40</span>
+          </a>
+        </div>
+
+        <div class="cv-banner">
+          <div>
+            <h3>Vous souhaitez consulter mon CV complet ?</h3>
+            <p>Ouvrez mon CV mis en page et prêt à être imprimé ou enregistré en PDF.</p>
+          </div>
+          <a href="cv.html" target="_blank" class="btn btn-primary">Ouvrir mon CV</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>© <span id="year"></span> KPASSOU Mano Anicet</p>
+      <p class="footer-links">
+        <a href="mailto:anicetmano496@gmail.com">anicetmano496@gmail.com</a>
+        <span>•</span>
+        <a href="https://github.com/anicetmano" target="_blank" rel="noopener noreferrer">github.com/anicetmano</a>
+      </p>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
